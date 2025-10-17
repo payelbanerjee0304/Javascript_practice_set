@@ -1,0 +1,12 @@
+.div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 12rem;
+}
+p {
+  font-weight: 700;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 20px;
+  color: rgb(197, 57, 57);
+}
